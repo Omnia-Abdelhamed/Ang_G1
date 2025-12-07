@@ -1,0 +1,74 @@
+/* #p1{
+    color: red;
+    background-color: #ddd;
+}
+div{
+    color: blue;
+    background-color: #ddd;
+}
+.item{
+    color: blue;
+    text-align: center;
+}
+.content{
+    background-color: pink;
+} */
+
+
+/* #p1{
+    color: blue;
+} */
+/* .item{
+    color: green;
+}
+p{
+    background-color: #ddd;
+    color: red;
+} */
+
+/* .container {
+    background-color: #ddd;
+}
+.container > p{
+    background-color: red;
+}
+.container ~ div {
+    background-color: pink;
+} */
+
+/* div.item{
+    color: red;
+} */
+
+/* input[required] {
+    background-color: red;
+} */
+
+/* input[type=text]{
+    background-color: green;
+} */
+
+/* .container p:nth-child(2n+1){
+    color: red;
+}
+.container p:nth-child(2n){
+    color: blue;
+} */
+
+/* .container::after {
+    content: "welcome";
+    background-color: yellow;
+    color: red;
+} */
+
+.container::first-letter{
+    background-color: yellow;
+    color: red;
+}
+::marker{
+    color: red;
+}
+::selection{
+    background-color: yellow;
+    color: red;
+}
